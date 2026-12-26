@@ -69,7 +69,7 @@ a91f891da7dc394d904dd4edebdb4d740c5427c6b35ada580eac5c8908c73275  arm64_162.0.82
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **x86** | `162.0.8240.0` | 426.76 MB | `3cea975d89823999...` | [Download](https://dl.google.com/release2/chrome/niyvp5t6x5nfhty73s2rbslrey_162.0.8240.0/162.0.8240.0_chrome_installer_uncompressed.exe) |
+| **x86** | `162.0.8240.1` | 602.79 MB | `8e0ee80e2b99d5f4...` | [Download](https://dl.google.com/release2/chrome/acnbul6nl3rjdtdke7ay2xeds6uq_162.0.8240.1/162.0.8240.1_chrome_installer_uncompressed.exe) |
 | **x64** | `162.0.8240.0` | 749.13 MB | `cdf7164691686b63...` | [Download](https://dl.google.com/release2/chrome/adouwkvityf35svrna4izmvqg5xq_162.0.8240.0/162.0.8240.0_chrome_installer_uncompressed.exe) |
 | **ARM64** | `162.0.8240.0` | 695.19 MB | `d1252673edda9864...` | [Download](https://dl.google.com/release2/chrome/dgz4gkbwqab5bdgqyvzfi7asvi_162.0.8240.0/162.0.8240.0_chrome_installer_uncompressed.exe) |
 
@@ -77,7 +77,7 @@ a91f891da7dc394d904dd4edebdb4d740c5427c6b35ada580eac5c8908c73275  arm64_162.0.82
 <summary>Full SHA-256 (sha256sum -c)</summary>
 
 ```
-3cea975d89823999597c4bc83d2d081d1a2fd303600e50e8594f1abd702f5952  x86_162.0.8240.0_chrome_installer_uncompressed.exe
+8e0ee80e2b99d5f4e3cdef063bf23cbe5fcf78e38420907528ecb56e79613271  x86_162.0.8240.1_chrome_installer_uncompressed.exe
 cdf7164691686b63dc4a54e2db726f90a952f0f160fab89a06f20f3efd793e0a  x64_162.0.8240.0_chrome_installer_uncompressed.exe
 d1252673edda9864e504c1d3688f4d95e8d1c6b8387b5d343e8c287e9c01f57b  arm64_162.0.8240.0_chrome_installer_uncompressed.exe
 ```
